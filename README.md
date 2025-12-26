@@ -1,6 +1,6 @@
 # EvalsHub
 
-EvalsHub is a premium discovery platform for open-source AI Agent evaluation tools and products. It provides a curated list of evaluations with detailed information, search capabilities, and category-based filtering.
+EvalsHub is a discovery platform for open-source AI Agent evaluation tools and products. It provides a curated list of evaluations with detailed information, search capabilities, and category-based filtering.
 
 ## 🚀 Features
 
